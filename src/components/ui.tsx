@@ -5,6 +5,7 @@ import {
   isValidElement,
   useEffect,
   useRef,
+  type AnchorHTMLAttributes,
   type CSSProperties,
   type FormEvent,
   type ReactElement,
@@ -126,7 +127,7 @@ export function NavLink({
   label?: string;
   style?: CSSProperties;
 } & Omit<
-  React.AnchorHTMLAttributes<HTMLAnchorElement>,
+  AnchorHTMLAttributes<HTMLAnchorElement>,
   "href" | "className" | "style" | "onClick"
 >) {
   const { navigate } = useNav();
@@ -182,7 +183,7 @@ export function MagLink({
   label?: string;
   style?: CSSProperties;
 } & Omit<
-  React.AnchorHTMLAttributes<HTMLAnchorElement>,
+  AnchorHTMLAttributes<HTMLAnchorElement>,
   "href" | "className" | "style" | "onClick"
 >) {
   const ref = useMagnet<HTMLAnchorElement>();
